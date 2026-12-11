@@ -6,3 +6,4 @@ serve.py
 *.pyc
 __pycache__/
 tests/out-*.png
+.vercel
