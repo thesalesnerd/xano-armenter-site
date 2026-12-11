@@ -146,3 +146,12 @@ SHOTS=<dir> node artfolio/e2e/website.e2e.mjs
   trivial conflict in `src/main.tsx`: both sides add imports and routes).
   **Parity session: apply that patch before your next production deploy, or the
   Website section disappears again.**
+
+## 6. Fix deployed 2026-12-11: tab outlines clipped
+
+Reported by Mike via the photo-capture session. The tab row scrolls sideways
+(`overflow-x-auto`), which also clipped the `ring-1` outlines drawn outside each
+tab. Tabs now use borders. Deployed to Artfolio production from
+`claude/artfolio-quick-update` at `015ff3c` (what was live) plus this one-line
+change: `artfolio/patches/0002-website-tabs-not-clipped.patch`. **Whoever deploys
+Artfolio next: apply it, or the clipping comes back.**

@@ -1,0 +1,38 @@
+From d8f9546a2f114f035105f757bd07262ec3114368 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 11 Dec 2026 11:44:10 +0000
+Subject: [PATCH] Website tabs: draw outlines with borders so the scrolling row
+ doesn't clip them
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01UB9rTxvGpLg9yPAiedRqaV
+---
+ src/pages/Website.tsx | 2 +-
+ tsconfig.tsbuildinfo  | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/src/pages/Website.tsx b/src/pages/Website.tsx
+index 7c4a026..afc2031 100644
+--- a/src/pages/Website.tsx
++++ b/src/pages/Website.tsx
+@@ -193,7 +193,7 @@ export default function Website() {
+             key={t.id}
+             role="tab"
+             aria-selected={tab === t.id}
+-            className={`shrink-0 rounded-full px-4 py-2 text-sm ring-1 ${tab === t.id ? 'bg-stone-900 text-white ring-stone-900' : 'bg-white text-stone-700 ring-stone-300 hover:bg-stone-100'}`}
++            className={`shrink-0 rounded-full border px-4 py-2 text-sm ${tab === t.id ? 'border-stone-900 bg-stone-900 text-white' : 'border-stone-300 bg-white text-stone-700 hover:bg-stone-100'}`}
+             onClick={() => setTab(t.id)}
+           >
+             {t.label}
+diff --git a/tsconfig.tsbuildinfo b/tsconfig.tsbuildinfo
+index a703803..a7389f0 100644
+--- a/tsconfig.tsbuildinfo
++++ b/tsconfig.tsbuildinfo
+@@ -1 +1 @@
+-{"root":["./src/auth.tsx","./src/main.tsx","./src/workspace.tsx","./src/components/FilterBar.tsx","./src/components/Layout.tsx","./src/components/PieceExtras.tsx","./src/components/PieceQr.tsx","./src/components/SaleForm.tsx","./src/components/form.tsx","./src/components/ui.tsx","./src/lib/database.types.ts","./src/lib/filters.ts","./src/lib/format.ts","./src/lib/images.ts","./src/lib/importer.ts","./src/lib/parity.ts","./src/lib/qr.ts","./src/lib/queries.ts","./src/lib/reports.ts","./src/lib/supabase.ts","./src/lib/types.ts","./src/lib/aa/aa-import.test.ts","./src/lib/aa/apply.integration.test.ts","./src/lib/aa/apply.ts","./src/lib/aa/fields.ts","./src/lib/aa/plan.ts","./src/lib/aa/sheets.ts","./src/pages/CollectionDetail.tsx","./src/pages/Collections.tsx","./src/pages/Contacts.tsx","./src/pages/Exhibitions.tsx","./src/pages/Home.tsx","./src/pages/Import.tsx","./src/pages/ImportAA.tsx","./src/pages/InvoiceDetail.tsx","./src/pages/Locations.tsx","./src/pages/Login.tsx","./src/pages/NewArtist.tsx","./src/pages/PieceEdit.tsx","./src/pages/Pieces.tsx","./src/pages/PublicPiece.tsx","./src/pages/PublicProfile.tsx","./src/pages/QrLabels.tsx","./src/pages/ReportPrint.tsx","./src/pages/Reports.tsx","./src/pages/Sales.tsx","./src/pages/Settings.tsx","./vite.config.ts"],"version":"5.9.3"}
+\ No newline at end of file
++{"root":["./src/auth.tsx","./src/main.tsx","./src/workspace.tsx","./src/components/Confetti.tsx","./src/components/FilterBar.tsx","./src/components/Layout.tsx","./src/components/PieceExtras.tsx","./src/components/PieceQr.tsx","./src/components/SaleForm.tsx","./src/components/WorkPicker.tsx","./src/components/form.tsx","./src/components/ui.tsx","./src/lib/database.types.ts","./src/lib/filters.ts","./src/lib/format.ts","./src/lib/images.ts","./src/lib/importer.ts","./src/lib/parity.ts","./src/lib/qr.ts","./src/lib/queries.ts","./src/lib/reports.ts","./src/lib/siteContent.ts","./src/lib/supabase.ts","./src/lib/types.ts","./src/lib/aa/aa-import.test.ts","./src/lib/aa/apply.integration.test.ts","./src/lib/aa/apply.ts","./src/lib/aa/fields.ts","./src/lib/aa/plan.ts","./src/lib/aa/sheets.ts","./src/lib/quick/i18n.ts","./src/lib/quick/places.ts","./src/lib/quick/progress.ts","./src/lib/quick/suggest.ts","./src/pages/CollectionDetail.tsx","./src/pages/Collections.tsx","./src/pages/Contacts.tsx","./src/pages/Exhibitions.tsx","./src/pages/Home.tsx","./src/pages/Import.tsx","./src/pages/ImportAA.tsx","./src/pages/InvoiceDetail.tsx","./src/pages/Locations.tsx","./src/pages/Login.tsx","./src/pages/NewArtist.tsx","./src/pages/PieceEdit.tsx","./src/pages/Pieces.tsx","./src/pages/PublicPiece.tsx","./src/pages/PublicProfile.tsx","./src/pages/QrLabels.tsx","./src/pages/ReportPrint.tsx","./src/pages/Reports.tsx","./src/pages/Sales.tsx","./src/pages/Settings.tsx","./src/pages/Website.tsx","./src/pages/quick/QuickDeck.tsx","./src/pages/quick/QuickDemo.tsx","./src/pages/quick/QuickUpdate.tsx","./src/pages/quick/parts.tsx","./vite.config.ts"],"version":"5.9.3"}
+\ No newline at end of file
+-- 
+2.43.0
+
