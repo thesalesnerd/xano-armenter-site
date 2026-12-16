@@ -1,0 +1,34 @@
+{
+  "profile_version": 1,
+  "project": "xano-armenter",
+  "kind": "site",
+  "confirmed": "2026-12-16",
+  "accounts": {},
+  "tools_by_role": {},
+  "methods": [],
+  "skills": {
+    "layers": [
+      "core",
+      "website",
+      "creative"
+    ],
+    "add": [],
+    "remove": []
+  },
+  "config": {
+    "skills_source": {
+      "value": "Drafted from the registry type to close the HQ setup gap (Mike 2026-12-16: 'All the gaps should be fixed', relayed by PM3.10). Layers not yet confirmed by Mike.",
+      "source": "HQ gaps session, 2026-12-16",
+      "date": "2026-12-16"
+    }
+  },
+  "tools": {},
+  "sources": {},
+  "adjustments": {},
+  "review": [
+    {
+      "path": "skills.layers",
+      "question": "Are these the right skill layers for xano-armenter: core, website, creative?"
+    }
+  ]
+}
